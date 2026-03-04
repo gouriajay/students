@@ -36,3 +36,12 @@
     transform: rotate(360deg);
   }
 }
+.nav-link {
+  color: black;
+  font-weight: 500;
+}
+
+.nav-link.active {
+  color: blue !important;
+  font-weight: bold;
+}
